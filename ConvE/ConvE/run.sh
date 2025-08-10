@@ -1,0 +1,1 @@
+CUDA_VISIBLE_DEVICES=0 python main.py --model conve --data mydata --input-drop 0.2 --hidden-drop 0.3 --feat-drop 0.2 --lr 0.003 --preprocess --epochs 50

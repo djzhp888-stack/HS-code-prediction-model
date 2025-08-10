@@ -1,0 +1,4 @@
+pip show torch
+pip install  --no-index torch-scatter -f https://pytorch-geometric.com/whl/torch-1.11.0+cu113.html
+
+https://pytorch-geometric.com/whl/
